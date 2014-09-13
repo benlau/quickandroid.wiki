@@ -2,19 +2,12 @@
 
 ## WISH / TODO 
 
-### 1. Installation/Build Script
-
-Requirement: 
-* Implement a .pri file
-* User includes the .pri file within their project file (.pro), then they could use this library immediately. 
-
-Reference:
-
-     https://www.mail-archive.com/development@qt-project.org/msg17313.html
-
-### 2. Components
+### 1. Components
 
 1. Tab Bar
+1. Alert Dialog (Example code is already in example program)
+
+(Please feel free to add any wanted components)
 
 # In Progress
 
