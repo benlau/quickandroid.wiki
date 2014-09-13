@@ -2,7 +2,7 @@
 
 ## WISH / TODO 
 
-### Installation/Build Script
+### 1. Installation/Build Script
 
 Requirement: 
 * Implement a .pri file
@@ -11,6 +11,10 @@ Requirement:
 Reference:
 
      https://www.mail-archive.com/development@qt-project.org/msg17313.html
+
+### 2. Components
+
+1. Tab Bar
 
 # In Progress
 
