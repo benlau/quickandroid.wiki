@@ -4,14 +4,14 @@
 
 No one has been assigned to those feature. Code contribution is welcome.
 
-### 1. Components
+# 1. Components
 
 1. Tab Bar
 1. Alert Dialog (Example code is already in example program)
 
 (Please feel free to add any wanted components)
 
-### 2. Misc
+# 2. Misc
 
 1. C++ Plugin to provide DP / DPI
 
@@ -19,3 +19,7 @@ No one has been assigned to those feature. Code contribution is welcome.
 
 * Navigation Drawer (Ben)
 * ViewPager (Ben) 
+
+## Reference
+
+1. [Qt for Android - hackpad.com](https://hackpad.com/Qt-for-Android-k4qF4OcbeeV)
