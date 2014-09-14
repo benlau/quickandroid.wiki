@@ -9,6 +9,10 @@
 
 (Please feel free to add any wanted components)
 
+### 2. Misc
+
+1. C++ Plugin to provide DP / DPI
+
 # In Progress
 
 * Navigation Drawer (Ben)
