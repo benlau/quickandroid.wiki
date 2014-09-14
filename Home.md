@@ -2,6 +2,8 @@
 
 ## WISH / TODO 
 
+No one has been assigned to those feature. Code contribution is welcome.
+
 ### 1. Components
 
 1. Tab Bar
