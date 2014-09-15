@@ -13,7 +13,6 @@ No one has been assigned to those feature. Code contribution is welcome.
 
 ## 2. Misc
 
-1. C++ Plugin to provide DP / DPI
 1. Haptic Feedback
 
 # In Progress
