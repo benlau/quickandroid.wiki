@@ -14,7 +14,8 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 ## 2. System Features
 
 1. Haptic Feedback (Trigger system's haptic feedback if enabled)
-2. Device Type Detection (Phone , Tablet , PC)
+1. Device Type Detection (Phone , Tablet , PC)
+1. Build script for compile .java file into .jar and bundle with the application
 
 ## 3. Improvement
 
