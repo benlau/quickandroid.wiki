@@ -23,7 +23,8 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 
 # In Progress
 
-* Navigation Drawer (Ben) ()
+* A Text Input Widget that support swipe and text select handle (@ DEV Branch already)
+* Navigation Drawer (Ben) (Not committed)
 * ViewPager (Ben) 
 
 ## Reference
