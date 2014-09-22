@@ -1,10 +1,12 @@
 # Welcome to the Quick Android wiki!
 
-# WISH / TODO 
+# WISH LIST
 
-No one has been assigned to those features/tasks. Code contribution is welcome.
+Please free feel to modify to submit your wanted components / features. 
 
-## 1. Components
+Remarks: No one has been assigned to the wish list. Code contribution is welcome.
+
+## 1. New Components
 
 1. Tab Bar
 1. Alert Dialog (Example code is already in example program , but it need to change the size to make it look likes a native component)
@@ -13,8 +15,6 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 1. TableView & TableCell (Android is Free Style, iOS has built-in few styles for Selection)
 1. iOS Popup Menu
 1. iOS NavigationBar - iOS Navigation Bar is different Android Action Bar.
-
-(Please feel free to add any wanted components)
 
 ## 2. System Features
 
@@ -33,5 +33,7 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 * ViewPager (Ben) 
 
 ## Reference
+
+Learning materials
 
 1. [Qt for Android - hackpad.com](https://hackpad.com/Qt-for-Android-k4qF4OcbeeV)
