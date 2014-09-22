@@ -8,6 +8,10 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 
 1. Tab Bar
 1. Alert Dialog (Example code is already in example program , but it need to change the size to make it look likes a native component)
+1. Progress Bar / Seek Bar
+1. Toggle Button
+1. TableView & TableCell (Android is Free Style, iOS has built-in few styles for Selection)
+1. iOS Popup Menu
 
 (Please feel free to add any wanted components)
 
@@ -20,6 +24,7 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 ## 3. Improvement
 
 1. ActionBar - Change the height to fit for Phone , Tablet and PC
+1. NavigationBar - iOS Navigation Bar is different Android Action Bar.
 
 # In Progress
 
