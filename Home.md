@@ -12,6 +12,7 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 1. Toggle Button
 1. TableView & TableCell (Android is Free Style, iOS has built-in few styles for Selection)
 1. iOS Popup Menu
+1. iOS NavigationBar - iOS Navigation Bar is different Android Action Bar.
 
 (Please feel free to add any wanted components)
 
@@ -24,7 +25,6 @@ No one has been assigned to those features/tasks. Code contribution is welcome.
 ## 3. Improvement
 
 1. ActionBar - Change the height to fit for Phone , Tablet and PC
-1. NavigationBar - iOS Navigation Bar is different Android Action Bar.
 
 # In Progress
 
