@@ -2,7 +2,7 @@
 
 # WISH LIST
 
-Please free feel to modify to submit your wanted components / features. 
+Please free feel to modify to submit your wanted components / features in this wiki or issue tracker. 
 
 Remarks: No one has been assigned to the wish list. Code contribution is welcome.
 
@@ -25,6 +25,7 @@ Remarks: No one has been assigned to the wish list. Code contribution is welcome
 ## 3. Improvement
 
 1. ActionBar - Change the height to fit for Phone , Tablet and PC
+2. Switch - A better nine patch image for the Thumb component is needed.
 
 # In Progress
 
