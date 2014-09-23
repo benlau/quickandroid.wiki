@@ -25,7 +25,7 @@ Remarks: No one has been assigned to the wish list. Code contribution is welcome
 ## 3. Improvement
 
 1. ActionBar - Change the height to fit for Phone , Tablet and PC
-2. Switch - A better nine patch image for the Thumb component is needed.
+2. TextSearchingHoloLight.qml - A better image is needed.
 
 # In Progress
 
