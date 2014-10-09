@@ -29,7 +29,6 @@ Remarks: No one has been assigned to the wish list. Code contribution is welcome
 
 # In Progress
 
-* A Text Input Widget that support swipe and text select handle (@ DEV Branch already)
 * Navigation Drawer (Ben) (Not committed)
 * ViewPager (Ben) 
 
